@@ -1,12 +1,12 @@
 ![Portada del portafolio de datos](assets/cover.svg)
 
-# Hola, soy [Tu Nombre] — Analista de Datos · BI Developer · Data Engineering
+# Hola, soy Angel Reyes Vargas — Analista de Datos · BI Developer · Data Engineering
 
 [English](README.md) | **Español**
 
 Convierto datos operativos en **modelos confiables, dashboards claros y mejores decisiones**. Mi stack principal es **Microsoft SQL Server, Power BI, ETL y Data Warehousing**, con **Python** para el análisis y **Git** para el control de versiones.
 
-[LinkedIn](https://www.linkedin.com/in/[tu-handle-de-linkedin]) · [Email](mailto:[tu.email@example.com]) · [CV]([enlace-a-tu-cv])
+[LinkedIn](https://www.linkedin.com/in/esthefano-pe) · [Email](mailto:valentin2006.25@gmail.com) 
 
 ---
 
@@ -64,8 +64,8 @@ Todos los datos mostrados en este repositorio están **anonimizados o son sinté
 
 ## Contacto
 
-- LinkedIn: [linkedin.com/in/[tu-handle-de-linkedin]](https://www.linkedin.com/in/[tu-handle-de-linkedin])
-- Email: [tu.email@example.com](mailto:[tu.email@example.com])
-- GitHub: [github.com/[tu-usuario]](https://github.com/[tu-usuario])
+- LinkedIn: linkedin.com/in/esthefano-pe(https://www.linkedin.com/in/esthefano-pe)
+- Email: valentin2006.25@gmail.com(mailto:valentin2006.25@gmail.com)
+- GitHub: github.com/esthefano-pe(https://github.com/esthefano-pe)
 
 *Código: licencia MIT · Casos de estudio y documentación: CC BY 4.0.*
