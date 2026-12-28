@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1280" height="560" fill="#F8FAFC"/>
+
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#0F172A">Legacy_Restaurante — data architecture</text>
+  <text x="40" y="80" font-size="15" fill="#64748B">From operational records to management decisions</text>
+
+  <!-- Card 1: SOURCE -->
+  <rect x="40" y="110" width="256" height="250" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="60" y="142" font-size="12" font-weight="700" letter-spacing="1.5" fill="#64748B">SOURCE</text>
+  <text x="60" y="178" font-size="20" font-weight="700" fill="#0F172A">Legacy system</text>
+  <text x="60" y="212" font-size="14" fill="#475569">Restaurant operations:</text>
+  <text x="60" y="238" font-size="14" fill="#475569">· Orders</text>
+  <text x="60" y="264" font-size="14" fill="#475569">· Inventory</text>
+  <text x="60" y="290" font-size="14" fill="#475569">· Employees &amp; payments</text>
+
+  <!-- Card 2: ETL -->
+  <rect x="352" y="110" width="256" height="250" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="372" y="142" font-size="12" font-weight="700" letter-spacing="1.5" fill="#B45309">ETL LAYER</text>
+  <text x="372" y="178" font-size="20" font-weight="700" fill="#0F172A">T-SQL scripts</text>
+  <text x="372" y="212" font-size="14" fill="#475569">DDL → schema definition</text>
+  <text x="372" y="238" font-size="14" fill="#475569">DML → extract, load &amp; clean</text>
+  <text x="372" y="264" font-size="14" fill="#475569">Quality rules applied</text>
+  <text x="372" y="290" font-size="14" fill="#475569">on every load</text>
+
+  <!-- Card 3: DATA WAREHOUSE -->
+  <rect x="664" y="110" width="256" height="250" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="684" y="142" font-size="12" font-weight="700" letter-spacing="1.5" fill="#1D4ED8">DATA WAREHOUSE</text>
+  <text x="684" y="178" font-size="20" font-weight="700" fill="#0F172A">Data warehouse</text>
+  <text x="684" y="212" font-size="14" fill="#475569">SQL Server · 13+ tables</text>
+  <text x="684" y="238" font-size="14" fill="#475569">Orders · Inventory</text>
+  <text x="684" y="264" font-size="14" fill="#475569">Employees · catalogs</text>
+  <text x="684" y="290" font-size="14" fill="#475569">Single source of truth</text>
+
+  <!-- Card 4: BI -->
+  <rect x="976" y="110" width="256" height="250" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="996" y="142" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0F766E">BI &amp; ANALYTICS</text>
+  <text x="996" y="178" font-size="20" font-weight="700" fill="#0F172A">Power BI</text>
+  <text x="996" y="212" font-size="14" fill="#475569">4 interactive dashboards:</text>
+  <text x="996" y="238" font-size="14" fill="#475569">· Star dishes</text>
+  <text x="996" y="264" font-size="14" fill="#475569">· Critical supplies</text>
+  <text x="996" y="290" font-size="14" fill="#475569">· Payment mix + 1 view</text>
+
+  <!-- Arrows -->
+  <g stroke="#94A3B8" stroke-width="3">
+    <line x1="300" y1="235" x2="338" y2="235"/>
+    <line x1="612" y1="235" x2="646" y2="235"/>
+    <line x1="924" y1="235" x2="958" y2="235"/>
+  </g>
+  <g fill="#94A3B8">
+    <polygon points="348,235 334,227 334,243"/>
+    <polygon points="656,235 642,227 642,243"/>
+    <polygon points="972,235 958,227 958,243"/>
+  </g>
+
+  <!-- Data quality band -->
+  <rect x="40" y="400" width="1200" height="110" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="64" y="436" font-size="12" font-weight="700" letter-spacing="1.5" fill="#0F172A">DATA QUALITY LAYER · APPLIED DURING THE ETL</text>
+
+  <g font-size="13" fill="#1E40AF">
+    <rect x="64" y="452" width="177" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="80" y="475">Referential integrity</text>
+
+    <rect x="253" y="452" width="122" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="269" y="475">Deduplication</text>
+
+    <rect x="387" y="452" width="191" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="403" y="475">Catalog standardization</text>
+
+    <rect x="590" y="452" width="122" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="606" y="475">Null handling</text>
+  </g>
+</svg>

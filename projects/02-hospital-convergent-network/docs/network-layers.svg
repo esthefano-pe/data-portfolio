@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1280" height="640" fill="#F8FAFC"/>
+
+  <text x="40" y="52" font-size="24" font-weight="700" fill="#0F172A">Convergent hospital network — design layers</text>
+  <text x="40" y="82" font-size="15" fill="#64748B">Voice, data and video on one segmented, secured and monitored infrastructure</text>
+
+  <!-- Band 1: SERVICES -->
+  <rect x="40" y="110" width="1200" height="104" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="64" y="136" width="6" height="52" rx="3" fill="#0F766E"/>
+  <text x="86" y="156" font-size="14" font-weight="700" letter-spacing="1.5" fill="#0F766E">SERVICES</text>
+  <text x="86" y="178" font-size="12.5" fill="#64748B">what runs on the network</text>
+  <g font-size="13" fill="#334155">
+    <rect x="330" y="144" width="198" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="346" y="167">VoIP telephony · Elastix</text>
+    <rect x="540" y="144" width="219" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="556" y="167">IP video surveillance · NVR</text>
+    <rect x="771" y="144" width="177" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="787" y="167">Clinical workstations</text>
+    <rect x="960" y="144" width="198" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="976" y="167">WLAN clients · WLC + APs</text>
+  </g>
+
+  <!-- Band 2: SEGMENTATION -->
+  <rect x="40" y="230" width="1200" height="104" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="64" y="256" width="6" height="52" rx="3" fill="#1D4ED8"/>
+  <text x="86" y="276" font-size="14" font-weight="700" letter-spacing="1.5" fill="#1D4ED8">SEGMENTATION</text>
+  <text x="86" y="298" font-size="12.5" fill="#64748B">how traffic is isolated</text>
+  <g font-size="13" fill="#334155">
+    <rect x="330" y="264" width="205" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="346" y="287">VLANs per functional area</text>
+    <rect x="547" y="264" width="191" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="563" y="287">WLAN segmentation (WLC)</text>
+    <rect x="750" y="264" width="303" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="766" y="287">Voice · Video · Data · Management VLANs</text>
+  </g>
+
+  <!-- Band 3: SECURITY -->
+  <rect x="40" y="350" width="1200" height="104" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="64" y="376" width="6" height="52" rx="3" fill="#B45309"/>
+  <text x="86" y="396" font-size="14" font-weight="700" letter-spacing="1.5" fill="#B45309">SECURITY</text>
+  <text x="86" y="418" font-size="12.5" fill="#64748B">how the perimeter is protected</text>
+  <g font-size="13" fill="#334155">
+    <rect x="330" y="384" width="156" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="346" y="407">Perimeter firewall</text>
+    <rect x="498" y="384" width="121" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="514" y="407">Port Security</text>
+    <rect x="631" y="384" width="170" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="647" y="407">SSH-only management</text>
+    <rect x="813" y="384" width="142" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="829" y="407">Device hardening</text>
+  </g>
+
+  <!-- Band 4: MONITORING -->
+  <rect x="40" y="470" width="1200" height="104" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="64" y="496" width="6" height="52" rx="3" fill="#6D28D9"/>
+  <text x="86" y="516" font-size="14" font-weight="700" letter-spacing="1.5" fill="#6D28D9">MONITORING &amp; QoS</text>
+  <text x="86" y="538" font-size="12.5" fill="#64748B">how performance is assured</text>
+  <g font-size="13" fill="#334155">
+    <rect x="330" y="504" width="226" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="346" y="527">QoS policies · voice priority</text>
+    <rect x="568" y="504" width="219" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="584" y="527">Traffic analysis · Wireshark</text>
+    <rect x="799" y="504" width="128" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+    <text x="815" y="527">SLA validation</text>
+  </g>
+
+  <text x="40" y="614" font-size="12.5" fill="#94A3B8">Academic design · Universidad César Vallejo (UCV) · conceptual architecture, no real patient data</text>
+</svg>

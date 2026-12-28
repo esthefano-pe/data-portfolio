@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#F1F5F9"/>
+  <rect x="50" y="50" width="1180" height="620" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <circle cx="100" cy="92" r="9" fill="#F87171"/>
+  <circle cx="130" cy="92" r="9" fill="#FBBF24"/>
+  <circle cx="160" cy="92" r="9" fill="#34D399"/>
+  <text x="196" y="98" font-size="18" font-weight="600" fill="#334155">Data warehouse model — SQL Server (13+ tables)</text>
+  <line x1="50" y1="124" x2="1230" y2="124" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="86" y="150" width="1108" height="486" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2" stroke-dasharray="12 9"/>
+
+  <!-- ER icon -->
+  <g>
+    <line x1="585" y1="236" x2="640" y2="300" stroke="#94A3B8" stroke-width="2.5"/>
+    <line x1="765" y1="236" x2="710" y2="300" stroke="#94A3B8" stroke-width="2.5"/>
+    <line x1="650" y1="208" x2="700" y2="208" stroke="#94A3B8" stroke-width="2.5"/>
+    <rect x="520" y="180" width="130" height="56" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2.5"/>
+    <text x="585" y="214" font-size="14" fill="#475569" text-anchor="middle">Dimension</text>
+    <rect x="700" y="180" width="130" height="56" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2.5"/>
+    <text x="765" y="214" font-size="14" fill="#475569" text-anchor="middle">Dimension</text>
+    <rect x="610" y="300" width="130" height="56" rx="8" fill="#CCFBF1" stroke="#14B8A6" stroke-width="2.5"/>
+    <text x="675" y="334" font-size="14" fill="#0F766E" text-anchor="middle">Fact table</text>
+  </g>
+
+  <text x="640" y="430" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">PLACEHOLDER — replace with your data model diagram</text>
+  <text x="640" y="466" text-anchor="middle" font-size="16" fill="#64748B">Export it from SQL Server (SSMS → Database Diagrams) or dbdiagram.io at high resolution</text>
+  <text x="640" y="498" text-anchor="middle" font-size="15" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">docs/screenshots/00-dw-model.png</text>
+</svg>
