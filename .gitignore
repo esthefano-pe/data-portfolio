@@ -1,0 +1,8 @@
+*.bak
+*.mdf
+*.ldf
+.env
+*.pbix.tmp
+.vs/
+Thumbs.db
+.DS_Store
