@@ -1,12 +1,12 @@
 ![Data portfolio — cover](assets/cover.svg)
 
-# Hi, I'm [Your Name] — Data Analyst · BI Developer · Data Engineering
+# Hi, I'm Reyes Vargas Angel  — Data Analyst · BI Developer · Data Engineering
 
 **English** | [Español](README.es.md)
 
 I turn operational data into **reliable data models, clear dashboards and better decisions**. My core stack is **Microsoft SQL Server, Power BI, ETL and Data Warehousing**, with **Python** for analysis and **Git** for version control.
 
-[LinkedIn](https://www.linkedin.com/in/[your-handle]) · [Email](mailto:[your.email@example.com]) · [CV]([link-to-your-cv])
+[LinkedIn](https://www.linkedin.com/in/angel-reyes-vargas-060187386) · [Email](mailto:valentin2006.25@gmail.com) 
 
 ---
 
@@ -64,8 +64,8 @@ All data shown in this repository is **anonymized or synthetic**. No real custom
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/[your-handle]](https://www.linkedin.com/in/[your-handle])
-- Email: [your.email@example.com](mailto:[your.email@example.com])
-- GitHub: [github.com/[your-username]](https://github.com/[your-username])
+- LinkedIn: [linkedin.com/in/[your-handle]](https://www.linkedin.com/in/angel-reyes-vargas-060187386)
+- Email: [your.email@example.com](mailto:valentin2006.25@gmail.com)
+- GitHub: [github.com/[your-username]](https://github.com/esthefano-pe)
 
 *Code: MIT license · Case studies and documentation: CC BY 4.0.*
