@@ -9,8 +9,8 @@
 | | |
 |---|---|
 | **Rol** | Desarrollador BI y ETL |
-| **Periodo** | Agosto 2026 – Diciembre 2026 |
-| **Contexto** | Proyecto académico / Proyecto para cliente |
+| **Periodo** | Agosto 2026 – December 2026 |
+| **Contexto** | Proyecto académico / Proyecto para un cliente |
 | **Stack** | Microsoft SQL Server · T-SQL · ETL (DDL/DML) · Data Warehousing · Power BI · Visual Studio · Git |
 
 ---
@@ -26,6 +26,8 @@ Chifa Marand es un *chifa* (restaurante de comida chino-peruana). Su operación 
 - **Entregar un dashboard interactivo de 5 páginas en Power BI** e interpretar los datos para sustentar decisiones gerenciales.
 
 ---
+
+**Antecedente:** el proyecto incluyó el análisis y diseño del sistema de gestión y un MVP web (HTML, CSS y JavaScript) con roles de mozo, cocina, caja y administrador.
 
 ## 2. Arquitectura de la solución
 
@@ -79,6 +81,18 @@ El ETL está escrito como procedimientos almacenados en T-SQL, incluidos junto a
 - Miembros especiales (`-1`) para no perder registros con datos faltantes.
 - Limpieza de espacios en textos y tratamiento de nulos.
 - Manejo de errores con transacciones y registro de cargas en `ETL_Log`.
+
+---
+
+### Controles de calidad
+
+- Fuente de 16 tablas operativas; modelo de 3 Data Marts con 4 tablas de hechos y 12 dimensiones.
+- 10 consultas de control: ventas conciliadas entre origen y Data Mart (S/ 1 357, diferencia 0).
+- Importes de cabecera cargados una sola vez para no inflar totales.
+- Detección de comprobantes y cobros duplicados (S/ 231) y de pedidos entregados sin cobro (S/ 271,50).
+- DNI y salario de empleados excluidos del modelo analítico.
+
+**Limitaciones:** solo 20 pedidos, por lo que los resultados son descriptivos; no hay registro de asistencia, mermas ni movimientos de inventario.
 
 ---
 
@@ -136,4 +150,4 @@ Un dashboard interactivo de 5 páginas:
 3. Abre las **capturas de los dashboards** (sección 5) — o el PDF / .pbix en [`powerbi/`](powerbi/).
 4. Revisa los **resultados** (sección 6).
 
-> **Nota sobre datos:** todos los datos publicados están anonimizados o son sintéticos. No se incluye información real de clientes, empleados ni finanzas.
+> **Nota sobre datos:** no se publican datos personales de clientes ni empleados.
