@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| **Rol** | BI and ETL Developer |
-| **Periodo** | August 2026 – December 2026 |
-| **Contexto** | Academic project / Client project |
+| **Role** | BI & ETL Developer |
+| **Period** | August 2025 – December 2026 |
+| **Context** | Academic project / Client project |
 | **Stack** | Microsoft SQL Server · T-SQL · ETL (DDL/DML) · Data Warehousing · Power BI · Visual Studio · Git |
 
 ---
@@ -26,6 +26,8 @@ Chifa Marand is a *chifa* (Chinese-Peruvian restaurant). Its daily operation —
 - **Deliver a 5-page interactive Power BI dashboard** and interpret the data to support management decisions.
 
 ---
+
+**Background:** the project included the analysis and design of the management system and a web MVP (HTML, CSS, JavaScript) with waiter, kitchen, cashier and administrator roles.
 
 ## 2. Solution architecture
 
@@ -79,6 +81,18 @@ The ETL is written as T-SQL stored procedures, included with the schema in [`sql
 - Special members (`-1`) so rows with missing data are not lost.
 - Text trimming and null handling.
 - Error handling with transactions and load logging in `ETL_Log`.
+
+---
+
+### Quality controls
+
+- Source with 16 operational tables; 3 data marts with 4 fact tables and 12 dimensions.
+- 10 control queries: sales reconciled between source and data mart (S/ 1,357, zero difference).
+- Header amounts loaded only once to avoid inflated totals.
+- Duplicate receipts and payments detected (S/ 231), plus delivered but unpaid orders (S/ 271.50).
+- Employee ID numbers and salaries excluded from the analytical model.
+
+**Limitations:** only 20 orders, so results are descriptive; there are no attendance, waste or stock movement records.
 
 ---
 
@@ -136,4 +150,4 @@ One interactive dashboard with 5 pages (page names in Spanish):
 3. Open the **dashboard screenshots** (section 5) — or the PDF / .pbix in [`powerbi/`](powerbi/).
 4. Check the **results** (section 6).
 
-> **Data note:** all published data is anonymized or synthetic. No real customer, employee or financial records are included.
+> **Data note:** no customer or employee personal data is published.
