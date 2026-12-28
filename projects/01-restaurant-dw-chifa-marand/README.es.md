@@ -8,9 +8,9 @@
 
 | | |
 |---|---|
-| **Rol** | [Tu Rol — ej. Analista BI / BI Developer / Desarrollador ETL] |
-| **Periodo** | [Mes Año – Mes Año] |
-| **Contexto** | [Proyecto académico / Proyecto personal / Proyecto para cliente] |
+| **Rol** | [Desarrollador BI y ETL] |
+| **Periodo** | [Agosto 2026 – Diciembre 2026] |
+| **Contexto** | [Proyecto académico / Proyecto para cliente] |
 | **Stack** | Microsoft SQL Server · T-SQL · ETL (DDL/DML) · Data Warehousing · Power BI · Visual Studio · Git |
 
 ---
