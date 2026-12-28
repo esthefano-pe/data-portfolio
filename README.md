@@ -64,9 +64,9 @@ All data shown in this repository is **anonymized or synthetic**. No real custom
 
 ## Contact
 
-- LinkedIn: linkedin.com/in/angel-reyes-vargas-060187386(https://www.linkedin.com/in/angel-reyes-vargas-060187386)
-- Email: valentin2006.25@gmail.com(mailto:valentin2006.25@gmail.com)
-- GitHub: github.com/esthefano-pe(https://github.com/esthefano-pe)
+- LinkedIn: [linkedin.com/in/angel-reyes-vargas-060187386](https://www.linkedin.com/in/angel-reyes-vargas-060187386)
+- Email: [valentin2006.25@gmail.com](mailto:valentin2006.25@gmail.com)
+- GitHub: [github.com/esthefano-pe](https://github.com/esthefano-pe)
 
 
 *Code: MIT license · Case studies and documentation: CC BY 4.0.*
