@@ -16,6 +16,7 @@ Convierto datos operativos en **modelos confiables, dashboards claros y mejores 
 |---|---|---|---|---|
 | 01 | **Sistema de Gestión y Data Warehouse para Restaurante — Chifa Marand** *(Legacy_Restaurante)* | Proyecto de datos end-to-end: sistema legacy → ETL en T-SQL → Data Warehouse de 13+ tablas → 4 dashboards en Power BI para decisiones gerenciales | SQL Server · T-SQL · ETL · Data Warehousing · Power BI · Git | [Leer el caso →](projects/01-restaurant-dw-chifa-marand/README.es.md) |
 | 02 | **Infraestructura de Red Convergente para Entorno Hospitalario** *(investigación aplicada, UCV)* | WLAN segmentada (WLC + VLANs), telefonía IP con Elastix, videovigilancia IP, seguridad perimetral y monitoreo QoS/Wireshark | WLC · VLAN · Elastix · Firewalls · QoS · Wireshark | [Leer el caso →](projects/02-hospital-convergent-network/README.es.md) |
+| 03 | **Red corporativa y cableado estructurado: TECMEC Ingenieros** | Diseño y simulación: VLANs, cableado Cat6, seguridad y presupuesto | Packet Tracer · AutoCAD · VLAN · NAT | [Leer el caso →](projects/03-tecmec-structured-cabling/README.es.md) |
 
 Cada carpeta de proyecto es un caso de estudio autocontenido: **contexto → arquitectura → decisiones de diseño → resultados**, con sus propios diagramas, capturas y documentación.
 
