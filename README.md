@@ -17,6 +17,7 @@ I turn operational data into **reliable data models, clear dashboards and better
 | 01 | **Restaurant Management System & Data Warehouse — Chifa Marand** *(Legacy_Restaurante)* | End-to-end data project: legacy source → T-SQL ETL → 13+ table data warehouse → 4 Power BI dashboards for management decisions | SQL Server · T-SQL · ETL · Data Warehousing · Power BI · Git | [Read the case study →](projects/01-restaurant-dw-chifa-marand/README.md) |
 | 02 | **Convergent Network Infrastructure for a Hospital Environment** *(applied research, UCV)* | Segmented WLAN (WLC + VLANs), VoIP on Elastix, IP CCTV, perimeter security and QoS/Wireshark monitoring | WLC · VLAN · Elastix · Firewalls · QoS · Wireshark | [Read the case study →](projects/02-hospital-convergent-network/README.md) |
 | 03 | **Corporate Network and Structured Cabling: TECMEC Ingenieros** | Design and simulation: VLANs, Cat6 cabling, security and budget | Packet Tracer · AutoCAD · VLAN · NAT | [Read the case study →](projects/03-tecmec-structured-cabling/README.md) |
+
 Each project folder is a self-contained case study: **context → architecture → design decisions → results**, with its own diagrams, screenshots and documentation.
 
 **Start here:** [Project 01 — Restaurant Data Warehouse & BI](projects/01-restaurant-dw-chifa-marand/README.md) — my main data project.
